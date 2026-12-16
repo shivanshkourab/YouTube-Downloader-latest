@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.buildozer/
+bin/
+build/
+dist/
+*.spec.bak
+ffmpeg/
